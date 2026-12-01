@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+creditcard.csv
+.streamlit/secrets.toml
+.env
+app_backup_before_ai_integration.py
+app_old_backup.py
+ml_engine_code.txt
+prediction_test.csv
+test_transactions.csv

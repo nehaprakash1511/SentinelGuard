@@ -1,0 +1,57 @@
+{
+    "model_name": "Random Forest",
+    "model_file": "random_forest_model.joblib",
+    "dataset": "creditcard.csv",
+    "total_transactions": 284807,
+    "training_transactions": 227845,
+    "testing_transactions": 56962,
+    "features": [
+        "Time",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V7",
+        "V8",
+        "V9",
+        "V10",
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17",
+        "V18",
+        "V19",
+        "V20",
+        "V21",
+        "V22",
+        "V23",
+        "V24",
+        "V25",
+        "V26",
+        "V27",
+        "V28",
+        "Amount"
+    ],
+    "metrics": {
+        "Accuracy": 0.9994908886626171,
+        "Precision": 0.9058823529411765,
+        "Recall": 0.7857142857142857,
+        "F1-score": 0.8415300546448088,
+        "ROC-AUC": 0.9573108734912085,
+        "Confusion Matrix": [
+            [
+                56856,
+                8
+            ],
+            [
+                21,
+                77
+            ]
+        ]
+    }
+}
